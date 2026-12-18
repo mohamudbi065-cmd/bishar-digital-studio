@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cybersecurity Lesson 5: Viruses, Trojans and Spyware | Bishar Digital Studio</title>
+  <meta name="description" content="Learn what computer viruses, Trojan horses and spyware are, how malware can affect devices, and how to stay safer online. English and Somali cybersecurity lesson by Bishar Digital Studio.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bishardigitalstudio.com/cybersecurity-lesson-5.html">
+  <style>
+    :root {
+      --navy: #071b2d;
+      --navy2: #102b43;
+      --green: #15966a;
+      --green-dark: #08734f;
+      --gold: #e5b94f;
+      --white: #ffffff;
+      --ink: #203040;
+      --muted: #627386;
+      --pale: #eef7f3;
+      --line: #dce6e2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: var(--ink);
+      background: #f4f7f8;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--navy2));
+      color: var(--white);
+      padding: 34px 18px;
+      border-bottom: 5px solid var(--green);
+    }
+    .header-inner, main, footer { max-width: 960px; margin: auto; }
+    .brand { color: #b8f0d7; font-weight: 700; letter-spacing: .5px; }
+    header h1 { line-height: 1.2; margin: 12px 0; font-size: clamp(1.8rem, 5vw, 2.7rem); }
+    header p { color: #e3edf3; max-width: 760px; margin-bottom: 0; }
+    .lesson-number {
+      display: inline-block; background: var(--green); color: white;
+      padding: 5px 12px; border-radius: 20px; font-weight: 700; font-size: .9rem;
+    }
+    main { padding: 24px 16px 40px; }
+    .intro, .lesson-section, .quiz, .navigation {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: 14px; padding: 22px; margin: 0 0 20px;
+      box-shadow: 0 4px 14px rgba(7,27,45,.045);
+    }
+    h2 { color: var(--navy); margin-top: 0; border-left: 5px solid var(--green); padding-left: 12px; }
+    h3 { color: var(--green-dark); margin-bottom: 6px; }
+    .somali {
+      background: var(--pale); border-left: 4px solid var(--green);
+      padding: 12px 15px; border-radius: 7px; margin: 12px 0 18px;
+    }
+    .term { color: var(--green-dark); font-weight: 700; }
+    .tip {
+      background: #fff8e7; border-left: 4px solid var(--gold);
+      padding: 12px 15px; border-radius: 7px; margin: 15px 0;
+    }
+    ul, ol { padding-left: 24px; }
+    li { margin: 7px 0; }
+    .quiz-question {
+      padding: 15px 0; border-bottom: 1px solid var(--line);
+    }
+    .quiz-question:last-of-type { border-bottom: 0; }
+    label { display: block; margin: 7px 0; cursor: pointer; }
+    button {
+      border: 0; border-radius: 8px; background: var(--green);
+      color: white; padding: 11px 18px; font-weight: 700; cursor: pointer;
+      font-size: 1rem;
+    }
+    button:hover { background: var(--green-dark); }
+    #quiz-result { font-weight: 700; margin-top: 14px; }
+    .navigation { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+    .navigation a {
+      color: var(--green-dark); font-weight: 700; text-decoration: none;
+    }
+    .navigation a:hover { text-decoration: underline; }
+    footer {
+      color: #d9e5eb; background: var(--navy); text-align: center;
+      padding: 22px 16px; max-width: none; border-top: 4px solid var(--green);
+    }
+    footer a { color: #a8e8ca; }
+    @media (max-width: 600px) {
+      .intro, .lesson-section, .quiz, .navigation { padding: 17px; }
+      header { padding: 28px 17px; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="brand">BISHAR DIGITAL STUDIO</div>
+    <span class="lesson-number">CYBERSECURITY LESSON 5</span>
+    <h1>Viruses, Trojans and Spyware</h1>
+    <p>Understand three common types of malware and learn practical ways to protect your devices and personal information.</p>
+    <p><strong>Casharka 5aad:</strong> Fayrasyada Kombiyuutarka, Trojan-ka iyo Spyware-ka</p>
+  </div>
+</header>
+
+<main>
+  <section class="intro">
+    <h2>Introduction | Hordhac</h2>
+    <p>Have you ever heard someone say, “My phone has a virus”? People often use this phrase to describe different kinds of harmful software. In this lesson, we will learn about three important examples: computer viruses, Trojan horses and spyware.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Ma maqashay qof leh, “Telefoonkayga fayras ayaa galay”? Dadku mararka qaar erayga fayras ayay u isticmaalaan barnaamijyo kala duwan oo waxyeello leh. Casharkan waxaan ku baranaynaa saddex nooc oo muhiim ah: Virus, Trojan Horse iyo Spyware.
+    </div>
+    <p><strong>Learning objectives:</strong> By the end of this lesson, you should be able to explain what each type of malware is, recognise common warning signs, and describe safe habits that reduce risk.</p>
+    <div class="somali">
+      <strong>Ujeeddada casharka:</strong> Marka aad dhammayso, waa inaad sharxi karto waxa ay yihiin saddexdan nooc ee malware-ka, garan karto calaamadaha digniinta, isla markaana sheegi karto hababka kaa caawinaya badbaadada.
+    </div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>1. What Is Malware? | Waa maxay Malware?</h2>
+    <p><span class="term">Malware</span> means malicious software: a program or file designed to harm a device, disrupt its operation, steal information, or gain unauthorised access.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Malware waa barnaamij ama fayl si ula kac ah loogu sameeyay inuu waxyeelleeyo qalab, carqaladeeyo shaqadiisa, xado xog, ama helo marin aan la oggolayn.
+    </div>
+    <p>Viruses, Trojan horses and spyware are different types of malware. They do not all work in the same way.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Virus, Trojan Horse iyo Spyware dhammaantood waa noocyo malware ah, balse isku si uma shaqeeyaan.
+    </div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>2. Computer Viruses | Fayrasyada Kombiyuutarka</h2>
+    <p>A <span class="term">computer virus</span> is a type of malware that attaches itself to a file or program. When an infected file is opened or run, the virus may spread by infecting other files or programs.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Computer Virus waa nooc malware ah oo isku dhejiya fayl ama barnaamij. Marka faylkaas la furo ama la shaqaysiiyo, fayrasku wuxuu isku dayi karaa inuu ku faafo faylal ama barnaamijyo kale.
+    </div>
+    <h3>Possible warning signs | Calaamadaha suuragalka ah</h3>
+    <ul>
+      <li>Your device becomes unusually slow.</li>
+      <li>Apps or files behave unexpectedly.</li>
+      <li>You notice unfamiliar changes to files.</li>
+      <li>Security software reports a threat.</li>
+    </ul>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong>
+      <ul>
+        <li>Qalabkaagu si aan caadi ahayn ayuu u gaabiyaa.</li>
+        <li>Barnaamijyo ama faylal ayaa u shaqeeya si aan la filayn.</li>
+        <li>Waxaad aragtaa isbeddello aadan samayn.</li>
+        <li>Barnaamijka amniga ayaa kuu soo sheega khatar.</li>
+      </ul>
+    </div>
+    <div class="tip"><strong>Important:</strong> A slow device does not automatically mean it has a virus. There can be many other causes, so check carefully rather than jumping to conclusions.</div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>3. Trojan Horses | Trojan-ka</h2>
+    <p>A <span class="term">Trojan horse</span> is malware that disguises itself as a useful or trustworthy app, file or download. A person may install or open it because it looks legitimate. Unlike a computer virus, a Trojan does not normally copy itself by infecting other files.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Trojan Horse waa malware iska dhigaya barnaamij, fayl ama wax la soo dejisanayo oo faa'iido leh ama la aamini karo. Qofku wuxuu rakibi karaa ama furi karaa sababtoo ah wuxuu u muuqdaa mid sax ah. Si ka duwan Virus-ka, Trojan-ku caadi ahaan iskuma faafiyo isagoo faylal kale infekshan gelinaya.
+    </div>
+    <h3>Example | Tusaale</h3>
+    <p>You find an unfamiliar website offering a “free premium app.” The download looks attractive, but the file may contain a Trojan that performs unwanted actions after installation.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Waxaad internetka ka heshaa bog aanad aqoon oo kuu ballanqaadaya “app lacag ah oo bilaash ah.” Faylka aad soo dejisanayso wuu kuu muuqan karaa mid fiican, balse wuxuu yeelan karaa Trojan sameeya hawlo aanad oggolayn marka la rakibo.
+    </div>
+    <div class="tip"><strong>Safety lesson:</strong> Download apps from official app stores or the developer's official website. Be cautious of cracked apps, unknown links and unexpected attachments.</div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>4. Spyware | Barnaamij Basaas ah</h2>
+    <p><span class="term">Spyware</span> is software that secretly collects information about a person or their device without proper permission. Depending on its design, it may collect browsing activity, device information or other personal data.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Spyware waa barnaamij si qarsoodi ah u ururiya xog ku saabsan qof ama qalabkiisa isaga oo aan haysan oggolaansho sax ah. Sida loo sameeyay ayay ku xiran tahay; wuxuu ururin karaa raadadka internetka, xogta qalabka ama macluumaad kale oo qofeed.
+    </div>
+    <h3>Why is it a concern? | Maxaa khatar ka dhigaya?</h3>
+    <ul>
+      <li>It can invade your privacy.</li>
+      <li>It may collect personal information.</li>
+      <li>Stolen information could be misused.</li>
+    </ul>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong>
+      <ul>
+        <li>Wuxuu faragelin karaa asturnaantaada.</li>
+        <li>Wuxuu ururin karaa xogtaada gaarka ah.</li>
+        <li>Xogta la xado waxaa loo adeegsan karaa si khaldan.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>5. Key Differences | Farqiga u Dhexeeya</h2>
+    <ul>
+      <li><strong>Virus:</strong> Attaches to files or programs and can spread when they are run.</li>
+      <li><strong>Trojan:</strong> Pretends to be legitimate or useful to trick someone into running it.</li>
+      <li><strong>Spyware:</strong> Secretly gathers information from a device or its user.</li>
+    </ul>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong>
+      <ul>
+        <li><strong>Virus:</strong> Wuxuu isku dhejiyaa faylal ama barnaamijyo, wuxuuna ku fidi karaa marka la shaqaysiiyo.</li>
+        <li><strong>Trojan:</strong> Wuxuu iska dhigaa wax la aamini karo si qofka loogu khiyaaneeyo inuu furo ama rakibo.</li>
+        <li><strong>Spyware:</strong> Wuxuu si qarsoodi ah xog uga ururiyaa qalabka ama qofka isticmaalaya.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>6. How to Protect Yourself | Sida Aad Isaga Ilaalin Karto</h2>
+    <ol>
+      <li>Install apps only from trusted, official sources.</li>
+      <li>Keep your operating system, apps and browser updated.</li>
+      <li>Use reputable security software where appropriate, and keep it updated.</li>
+      <li>Do not open unexpected attachments or suspicious links.</li>
+      <li>Review app permissions and remove apps you no longer need.</li>
+      <li>Back up important files regularly.</li>
+      <li>Use strong, unique passwords and enable two-factor authentication on important accounts.</li>
+    </ol>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong>
+      <ol>
+        <li>Barnaamijyada ka soo dejiso ilo rasmi ah oo la aamini karo.</li>
+        <li>Cusboonaysii nidaamka qalabka, apps-ka iyo browser-ka.</li>
+        <li>Isticmaal barnaamij amni oo sumcad leh marka loo baahdo, kana dhig mid cusub.</li>
+        <li>Ha furin lifaaqyo aadan filayn ama xiriiriyeyaal shaki leh.</li>
+        <li>Hubi oggolaanshaha apps-ka, kana saar kuwa aadan u baahnayn.</li>
+        <li>Si joogto ah u kaydi faylasha muhiimka ah.</li>
+        <li>Isticmaal furayaal sir ah oo adag oo kala duwan, kuna dar xaqiijinta laba-tallaabo (2FA) akoonnada muhiimka ah.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="lesson-section">
+    <h2>7. What Should You Do If You Suspect Malware? | Maxaad Samaynaysaa Haddii Aad Ka Shakido Malware?</h2>
+    <ol>
+      <li>Stop entering passwords or sensitive information on the affected device.</li>
+      <li>Use trusted security software or built-in device security to scan it.</li>
+      <li>Remove or quarantine detected threats by following the security software's instructions.</li>
+      <li>Update the device and apps using official update settings.</li>
+      <li>If you think an account may be compromised, change its password from a different, trusted device and review account security settings.</li>
+      <li>Ask a trusted, qualified technician for help if the problem continues.</li>
+    </ol>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong>
+      <ol>
+        <li>Jooji gelinta furayaasha sirta ah ama xogta muhiimka ah qalabka aad ka shakisan tahay.</li>
+        <li>Ku baar qalabka adigoo adeegsanaya barnaamij amni oo la aamini karo ama amniga ku dhex jira qalabka.</li>
+        <li>Raac tilmaamaha barnaamijka amniga si khatarta loo karantiilo ama looga saaro.</li>
+        <li>Qalabka iyo apps-ka ka cusboonaysii meelaha rasmiga ah.</li>
+        <li>Haddii aad ka shakido in akoon la galay, adigoo adeegsanaya qalab kale oo la aamini karo beddel furaha sirta ah, hubina dejimaha amniga.</li>
+        <li>Haddii dhibaatadu sii socoto, caawimaad ka raadso farsamo-yaqaan lagu kalsoon yahay oo aqoon leh.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="quiz">
+    <h2>Knowledge Check | Isku Tijaabi</h2>
+    <p>Choose the best answer for each question.</p>
+    <form id="lesson-quiz">
+      <div class="quiz-question">
+        <strong>1. What does malware mean?</strong>
+        <label><input type="radio" name="q1" value="a"> A useful computer program</label>
+        <label><input type="radio" name="q1" value="b"> Malicious software designed to cause harm or misuse</label>
+        <label><input type="radio" name="q1" value="c"> A type of computer screen</label>
+      </div>
+      <div class="quiz-question">
+        <strong>2. Which malware disguises itself as a legitimate app or file?</strong>
+        <label><input type="radio" name="q2" value="a"> Trojan horse</label>
+        <label><input type="radio" name="q2" value="b"> Firewall</label>
+        <label><input type="radio" name="q2" value="c"> Backup</label>
+      </div>
+      <div class="quiz-question">
+        <strong>3. What is a main purpose of spyware?</strong>
+        <label><input type="radio" name="q3" value="a"> To improve screen brightness</label>
+        <label><input type="radio" name="q3" value="b"> To secretly collect information</label>
+        <label><input type="radio" name="q3" value="c"> To charge a phone battery</label>
+      </div>
+      <div class="quiz-question">
+        <strong>4. What is a safer way to install apps?</strong>
+        <label><input type="radio" name="q4" value="a"> From random pop-up advertisements</label>
+        <label><input type="radio" name="q4" value="b"> From unknown file-sharing links</label>
+        <label><input type="radio" name="q4" value="c"> From official, trusted sources</label>
+      </div>
+      <button type="button" onclick="checkAnswers()">Check My Answers</button>
+      <p id="quiz-result" aria-live="polite"></p>
+    </form>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Dooro jawaabta saxda ah su'aal kasta, kadibna riix “Check My Answers” si aad u aragto natiijadaada.
+    </div>
+  </section>
+
+  <section class="intro">
+    <h2>Lesson Summary | Gunaanadka Casharka</h2>
+    <p>Viruses, Trojan horses and spyware are different forms of malware. Understanding how they work helps you make safer decisions when downloading files, installing apps and using the internet. Stay alert, keep your devices updated and protect your personal information.</p>
+    <div class="somali">
+      <strong>Af-Soomaali:</strong> Virus, Trojan Horse iyo Spyware waa noocyo kala duwan oo malware ah. Fahamka sida ay u shaqeeyaan wuxuu kaa caawinayaa inaad go'aanno ammaan ah gaarto marka aad faylal soo dejisanayso, apps rakibayso ama internetka isticmaalayso. Feejignow, qalabkaaga cusboonaysii, xogtaadana ilaali.
+    </div>
+    <p><strong>Key terms:</strong> Malware • Virus • Trojan Horse • Spyware • Privacy • Security Update • Backup</p>
+    <p><strong>Casharka xiga:</strong> Lesson 6 – Ransomware.</p>
+  </section>
+
+  <nav class="navigation" aria-label="Lesson navigation">
+    <a href="cybersecurity-lesson-4.html">← Previous: Lesson 4</a>
+    <a href="index.html">Home</a>
+    <span><strong>Next:</strong> Lesson 6 – Ransomware (coming next)</span>
+  </nav>
+</main>
+
+<footer>
+  <p><strong>Bishar Digital Studio</strong></p>
+  <p>Digital Skills • Cybersecurity Awareness • Community Information</p>
+  <p><a href="https://bishardigitalstudio.com/">Visit Bishar Digital Studio</a></p>
+  <p>© 2026 Bishar Digital Studio. All rights reserved.</p>
+</footer>
+
+<script>
+  function checkAnswers() {
+    const answers = { q1: "b", q2: "a", q3: "b", q4: "c" };
+    let score = 0;
+    let unanswered = 0;
+    for (const [question, correct] of Object.entries(answers)) {
+      const selected = document.querySelector('input[name="' + question + '"]:checked');
+      if (!selected) unanswered++;
+      else if (selected.value === correct) score++;
+    }
+    const result = document.getElementById("quiz-result");
+    if (unanswered > 0) {
+      result.textContent = "Please answer all four questions before checking your score.";
+    } else {
+      result.textContent = "Your score: " + score + " out of 4. " +
+        (score === 4 ? "Excellent work!" : "Review the lesson and try again.");
+    }
+  }
+</script>
+</body>
+</html>
