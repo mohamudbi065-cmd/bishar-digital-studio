@@ -1,414 +1,685 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6C0R5Y01V2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6C0R5Y01V2');
-</script>
+    <!-- Google Analytics: preserve the existing measurement ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6C0R5Y01V2"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-6C0R5Y01V2');
+    </script>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bishar Digital Studio | Affordable Design & Digital Services</title>
-        <meta name="description" content="Bishar Digital Studio provides affordable logo design, poster design, banners, CV writing, passport photos, document typing, and digital services for individuals and businesses in Kenya.">
-    <meta property="og:title" content="Bishar Digital Studio | Affordable Design & Digital Services">
-<meta property="og:description" content="Professional, fast, and affordable digital services for individuals and businesses.">
-<meta property="og:url" content="https://bishardigitalstudio.com">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://bishardigitalstudio.com/images/mb-logo.png">
+    <title>Bishar Digital Studio | Creative Design, Digital Learning & Regional Media</title>
+    <meta name="description" content="Bishar Digital Studio offers logo design, poster design, CV writing, cybersecurity and digital education, business promotions, civic discussions, and verified community and regional information in Kenya.">
+    <meta name="keywords" content="Bishar Digital Studio, logo design, poster design, CV writing, cybersecurity education, digital skills, Garissa news, Lagdera news, Northeastern Kenya, business advertising">
+    <meta name="author" content="Bishar Digital Studio">
+
+    <meta property="og:title" content="Bishar Digital Studio | Creative Design, Digital Learning & Regional Media">
+    <meta property="og:description" content="Creative design, digital knowledge, business promotion, civic engagement and community information.">
+    <meta property="og:url" content="https://bishardigitalstudio.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://bishardigitalstudio.com/images/mb-logo.png">
+
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="canonical" href="https://bishardigitalstudio.com/">
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Bishar Digital Studio",
-  "url": "https://bishardigitalstudio.com/",
-  "logo": "https://bishardigitalstudio.com/images/mb-logo.png",
-  "description": "Bishar Digital Studio offers affordable logo design, poster design, CV writing, passport photos, document typing, and digital services in Kenya.",
-  "email": "mohamudbi065@gmail.com",
-  "telephone": "+254768445136"
-}
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Bishar Digital Studio",
+        "url": "https://bishardigitalstudio.com/",
+        "logo": "https://bishardigitalstudio.com/images/mb-logo.png",
+        "description": "Creative design, digital education, cybersecurity awareness, business promotion and community information in Kenya.",
+        "email": "mohamudbi065@gmail.com",
+        "telephone": "+254768445136",
+        "areaServed": {
+            "@type": "Country",
+            "name": "Kenya"
+        }
+    }
     </script>
+
+    <!-- Additional styles for the expanded homepage. Existing style.css remains active. -->
+    <style>
+        .platform-intro {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        .platform-grid,
+        .news-grid,
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .platform-card,
+        .news-card,
+        .business-profile-card {
+            background: #ffffff;
+            border: 1px solid #e3e9ef;
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 5px 18px rgba(16, 29, 53, 0.06);
+            height: 100%;
+        }
+
+        .platform-card h3,
+        .news-card h3,
+        .business-profile-card h3 {
+            color: #101d35;
+            margin: 12px 0;
+        }
+
+        .platform-card p,
+        .news-card p,
+        .business-profile-card p {
+            line-height: 1.7;
+        }
+
+        .platform-icon {
+            font-size: 30px;
+        }
+
+        .section-note {
+            max-width: 780px;
+            margin: 16px auto 0;
+            text-align: center;
+            line-height: 1.7;
+            color: #526174;
+        }
+
+        .editorial-label,
+        .business-label {
+            color: #159653;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+        }
+
+        .business-profile-card {
+            border-top: 4px solid #20b66b;
+        }
+
+        .business-actions,
+        .section-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .notice-panel {
+            background: #f3f7f9;
+            border-left: 4px solid #20b66b;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 24px;
+            line-height: 1.7;
+        }
+
+        .feedback-card {
+            background: #101d35;
+            border: 1px solid #20b66b;
+            border-left: 5px solid #20b66b;
+            border-radius: 14px;
+            padding: 35px 22px;
+            margin: 35px auto;
+            text-align: center;
+            max-width: 850px;
+            color: #ffffff;
+        }
+
+        .feedback-content h2 {
+            color: #ffffff;
+            margin: 12px 0;
+            font-size: 27px;
+        }
+
+        .feedback-label {
+            color: #20d681;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .feedback-content p {
+            color: #e0e7ef;
+            line-height: 1.7;
+            max-width: 620px;
+            margin: 12px auto 22px;
+        }
+
+        .feedback-card .button {
+            display: inline-block;
+            background: #20b66b;
+            color: #ffffff;
+            padding: 13px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .feedback-card .button:hover {
+            background: #159653;
+        }
+
+        .feedback-content small {
+            display: block;
+            color: #b8c5d5;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 600px) {
+            .platform-card,
+            .news-card,
+            .business-profile-card {
+                padding: 19px;
+            }
+
+            .business-actions,
+            .section-actions {
+                flex-direction: column;
+            }
+
+            .business-actions .button,
+            .section-actions .button {
+                text-align: center;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-<nav>
-<a href="#">Home</a>
-<a href="#services">Services</a>
-<a href="cv-writing.html">CV Writing Portfolio</a>
-<a href="#cybersecurity">Cybersecurity Lessons</a>
-<a href="#advertise">Advertisements</a>
-<a href="rashka-style-haircut.html">Rashka Style Haircut</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-<a href="community-information.html">Community Information</a>
-</nav>
-    
-
-
+    <nav aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#cybersecurity">Digital Learning</a>
+        <a href="#politics">Politics & Governance</a>
+        <a href="#regional-news">Regional News</a>
+        <a href="#business-directory">Business Directory</a>
+        <a href="community-information.html">Community Information</a>
+        <a href="cv-writing.html">CV Portfolio</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
     <main>
 
+        <!-- HERO -->
         <section id="hero">
-    <div class="hero-text">
-        <img src="images/mb-logo.png" alt="Bishar Digital Studio logo" class="logo">
+            <div class="hero-text">
+                <img src="images/mb-logo.png" alt="Bishar Digital Studio logo" class="logo">
 
-        <p class="hero-label">CREATIVE DIGITAL SOLUTIONS</p>
-        <h1>BISHAR DIGITAL STUDIO</h1>
+                <p class="hero-label">CREATIVE DESIGN • DIGITAL KNOWLEDGE • REGIONAL MEDIA</p>
+                <h1>BISHAR DIGITAL STUDIO</h1>
 
-        <p class="hero-description">
-            Professional, fast, and affordable digital services for
-            individuals and businesses.
-        </p>
+                <p class="hero-description">
+                    A creative and digital platform connecting people with useful knowledge,
+                    business promotions and reliable community information.
+                </p>
 
-        <div class="hero-buttons">
-            <a class="button button-primary" href="#services">View Our Services</a>
-            <a class="button button-secondary" href="#contact">Contact Us</a>
-        </div>
-    </div>
-            
-    <div class="hero-image">
-        <img
-            src="images/profile-photo.png"
-            alt="Bishar, founder of Bishar Digital Studio"
-            class="profile-photo">
-    </div>
-</section>
-<section id="services">
-    <div class="section-heading">
-        <p>WHAT WE OFFER</p>
-        <h2>Our Services</h2>
-        <span>Practical digital solutions delivered professionally and affordably.</span>
-    </div>
+                <div class="hero-buttons">
+                    <a class="button button-primary" href="#platform">Explore Our Platform</a>
+                    <a class="button button-secondary" href="#contact">Contact Us</a>
+                </div>
+            </div>
 
-    <div class="service-grid">
-        <article class="service-card">
-            <div class="service-icon">🎨</div>
-            <h3>Logo Design</h3>
-            <p>Memorable logos that give your business a professional identity.</p>
-        </article>
+            <div class="hero-image">
+                <img
+                    src="images/profile-photo.png"
+                    alt="Founder of Bishar Digital Studio"
+                    class="profile-photo">
+            </div>
+        </section>
 
-        <article class="service-card">
-            <div class="service-icon">🖼️</div>
-            <h3>Poster Design</h3>
-            <p>Eye-catching posters for promotions, events, and announcements.</p>
-        </article>
+        <!-- PLATFORM OVERVIEW -->
+        <section id="platform">
+            <div class="section-heading">
+                <p>WHAT YOU CAN FIND HERE</p>
+                <h2>More Than a Digital Studio</h2>
+                <span>Creative services, learning resources, business visibility and community information.</span>
+            </div>
 
-        <article class="service-card">
-            <div class="service-icon">📢</div>
-            <h3>Banner Design</h3>
-            <p>Clear and attractive banners for online or printed use.</p>
-        </article>
+            <div class="platform-grid">
+                <article class="platform-card">
+                    <div class="platform-icon">🎨</div>
+                    <h3>Creative Services</h3>
+                    <p>Logo design, poster design and professional CV writing for individuals, businesses and organisations.</p>
+                    <a class="button button-primary" href="#services">Explore Services</a>
+                </article>
 
-        <article class="service-card">
-            <div class="service-icon">📄</div>
-            <h3>CV Writing</h3>
-            <p>Professional CVs that help you present your skills with confidence.</p>
-        </article>
+                <article class="platform-card">
+                    <div class="platform-icon">🔐</div>
+                    <h3>Digital Education</h3>
+                    <p>Cybersecurity awareness, digital skills and practical technology learning resources.</p>
+                    <a class="button button-primary" href="#cybersecurity">Start Learning</a>
+                </article>
 
-        <article class="service-card">
-            <div class="service-icon">📸</div>
-            <h3>Passport Photos</h3>
-            <p>Quality passport-size photographs prepared for your needs.</p>
-        </article>
+                <article class="platform-card">
+                    <div class="platform-icon">🗳️</div>
+                    <h3>Civic Engagement</h3>
+                    <p>Political developments, governance discussions and public-interest questions presented responsibly.</p>
+                    <a class="button button-primary" href="#politics">Explore Civic Affairs</a>
+                </article>
 
-        <article class="service-card">
-            <div class="service-icon">⌨️</div>
-            <h3>Typing Documents</h3>
-            <p>Accurate typing for letters, applications, and other documents.</p>
-        </article>
+                <article class="platform-card">
+                    <div class="platform-icon">📰</div>
+                    <h3>Regional & Community Information</h3>
+                    <p>Community notices and regional updates, with a focus on Lagdera, Garissa and Northeastern Kenya.</p>
+                    <a class="button button-primary" href="#regional-news">Explore Regional News</a>
+                </article>
 
-        <article class="service-card">
-            <div class="service-icon">🛡️</div>
-            <h3>Cybersecurity Services</h3>
-            <p>Helpful digital-security guidance to protect your online presence.</p>
-        </article>
-    </div>
-</section>
+                <article class="platform-card">
+                    <div class="platform-icon">📣</div>
+                    <h3>Business Promotions</h3>
+                    <p>Business profiles, product catalogues and promotional opportunities for local and regional businesses.</p>
+                    <a class="button button-primary" href="#business-directory">Discover Businesses</a>
+                </article>
+            </div>
+        </section>
 
-<!-- Cybersecurity Learning Centre -->
-<section id="cybersecurity">
+        <!-- CORE SERVICES -->
+        <section id="services">
+            <div class="section-heading">
+                <p>CREATIVITY AND DIGITAL SOLUTIONS</p>
+                <h2>Our Core Services</h2>
+                <span>Focused creative services for individuals, businesses and organisations.</span>
+            </div>
 
-    <div class="section-heading">
-        <p>LEARN AND STAY PROTECTED</p>
-        <h2>Cybersecurity Learning Centre</h2>
-        <span>
-            Learn essential cybersecurity skills through our
-            step-by-step educational lessons.
-        </span>
-    </div>
-
-    <div class="service-grid">
-
-        <article class="service-card">
-            <div class="service-icon">🔐</div>
-            <h3>Cybersecurity Lesson 1</h3>
-            <p>Introduction to Cybersecurity</p>
-            <a href="cybersecurity-lesson-1.html"
-               class="button button-primary">
-                Start Lesson 1
-            </a>
-        </article>
-
-        <article class="service-card">
-            <div class="service-icon">🛡️</div>
-            <h3>Cybersecurity Lesson 2</h3>
-            <p>Continue your cybersecurity learning journey.</p>
-            <a href="cybersecurity-lesson-2.html"
-               class="button button-primary">
-                Start Lesson 2
-            </a>
-        </article>
-
-        <article class="service-card">
-            <div class="service-icon">💻</div>
-            <h3>Cybersecurity Lesson 3</h3>
-            <p>Five Common Cybersecurity Threats</p>
-            <a href="cybersecurity-lesson-3.html"
-               class="button button-primary">
-                Start Lesson 3
-            </a>
-        </article>
+            <div class="service-grid">
                 <article class="service-card">
-            <div class="service-icon">🔒</div>
-            <h3>Cybersecurity Lesson 4</h3>
-            <p>How to Protect Yourself from Cybersecurity Threats</p>
-            <a href="cybersecurity-lesson-4.html"
-               class="button button-primary">
-                Start Lesson 4
-            </a>
-        </article>
-        <article class="service-card">
-    <div class="service-icon">🛡️</div>
-    <h3>Cybersecurity Lesson 5</h3>
-    <p>Viruses, Trojans and Spyware</p>
-    <a href="cybersecurity-lesson-5.html"
-       class="button button-primary">
-        Start Lesson 5
-    </a>
-        </article>
+                    <div class="service-icon">🎨</div>
+                    <h3>Logo Design</h3>
+                    <p>Professional and memorable logos that establish a distinctive identity for your business or organisation.</p>
+                </article>
 
-    </div>
+                <article class="service-card">
+                    <div class="service-icon">🖼️</div>
+                    <h3>Poster Design</h3>
+                    <p>Creative promotional posters for events, business campaigns, announcements and social media.</p>
+                </article>
 
-</section>
-<!-- End Cybersecurity Learning Centre -->
+                <article class="service-card">
+                    <div class="service-icon">📄</div>
+                    <h3>CV Writing</h3>
+                    <p>Well-structured and professional CVs that present your qualifications, skills and experience clearly.</p>
+                    <a href="cv-writing.html" class="button button-primary">View CV Portfolio</a>
+                </article>
 
+                <article class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Digital & Cybersecurity</h3>
+                    <p>Digital skills, technology guidance and cybersecurity awareness to help people navigate the digital world safely.</p>
+                    <a href="#cybersecurity" class="button button-primary">Explore Digital Learning</a>
+                </article>
+            </div>
+        </section>
 
-<!-- Business Advertisement Section -->
-<section id="advertise">
+        <!-- CYBERSECURITY LEARNING CENTRE -->
+        <section id="cybersecurity">
+            <div class="section-heading">
+                <p>LEARN AND STAY PROTECTED</p>
+                <h2>Cybersecurity Learning Centre</h2>
+                <span>Learn essential cybersecurity skills through our step-by-step educational lessons.</span>
+            </div>
 
-    <div class="section-heading">
-        <p>OUR ADVERTISING PARTNERS</p>
-        <h2>Featured Business</h2>
-        <span>Discover businesses and services advertised through Bishar Digital Studio.</span>
-    </div>
+            <div class="service-grid">
+                <article class="service-card">
+                    <div class="service-icon">🔐</div>
+                    <h3>Cybersecurity Lesson 1</h3>
+                    <p>Introduction to Cybersecurity</p>
+                    <a href="cybersecurity-lesson-1.html" class="button button-primary">Start Lesson 1</a>
+                </article>
 
-    <div class="advertisement-card">
+                <article class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Cybersecurity Lesson 2</h3>
+                    <p>Continue your cybersecurity learning journey.</p>
+                    <a href="cybersecurity-lesson-2.html" class="button button-primary">Start Lesson 2</a>
+                </article>
 
-        <div class="advertisement-content">
-            <p class="advertisement-label">FEATURED ADVERTISER</p>
+                <article class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Cybersecurity Lesson 3</h3>
+                    <p>Five Common Cybersecurity Threats</p>
+                    <a href="cybersecurity-lesson-3.html" class="button button-primary">Start Lesson 3</a>
+                </article>
 
-            <h2>AK FITNESS CO</h2>
+                <article class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3>Cybersecurity Lesson 4</h3>
+                    <p>How to Protect Yourself from Cybersecurity Threats</p>
+                    <a href="cybersecurity-lesson-4.html" class="button button-primary">Start Lesson 4</a>
+                </article>
 
-            <p>
-                Discover fitness equipment and accessories
-                from AK Fitness Co. Serving customers in Dagahley
-                with delivery options across Kenya.
+                <article class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Cybersecurity Lesson 5</h3>
+                    <p>Viruses, Trojans and Spyware</p>
+                    <a href="cybersecurity-lesson-5.html" class="button button-primary">Start Lesson 5</a>
+                </article>
+            </div>
+
+            <p class="section-note">
+                More lessons and digital skills resources will be added as the learning programme develops.
             </p>
+        </section>
 
-            <a
-                href="https://wa.me/c/254745655067"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="button advertisement-button">
-                Explore Products on WhatsApp
-            </a>
-                        <a
-                href="ak-fitness-co.html"
-                class="button advertisement-button">
-                View Product Catalogue
-            </a>
-        </div>
+        <!-- POLITICS AND GOVERNANCE -->
+        <section id="politics">
+            <div class="section-heading">
+                <p>PUBLIC AFFAIRS AND CIVIC PARTICIPATION</p>
+                <h2>Politics, Governance & Civic Affairs</h2>
+                <span>A space for informed discussion about leadership, public service and issues affecting communities.</span>
+            </div>
 
-    </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <p class="editorial-label">Leadership & Representation</p>
+                    <h3>Leadership Discussions</h3>
+                    <p>Follow public announcements, candidate declarations, leadership activities and developments at constituency, county and national levels.</p>
+                </article>
 
-</section>
-<!-- End Business Advertisement Section -->
+                <article class="news-card">
+                    <p class="editorial-label">Public Opinion</p>
+                    <h3>Community Questions</h3>
+                    <p>Take part in respectful public discussions about leadership priorities, representation and the issues residents want addressed.</p>
+                </article>
 
+                <article class="news-card">
+                    <p class="editorial-label">Governance</p>
+                    <h3>Policies & Public Issues</h3>
+                    <p>Explore public decisions, development priorities, service delivery and other matters of civic interest.</p>
+                </article>
+            </div>
+
+            <div class="notice-panel">
+                <strong>Editorial note:</strong> Public opinion questions on this platform are informal audience discussions,
+                not scientific opinion polls or official election results. Political claims and statements should be attributed
+                and checked before publication. Different viewpoints are welcome; abusive or discriminatory content is not.
+            </div>
+        </section>
+
+        <!-- REGIONAL NEWS -->
+        <section id="regional-news">
+            <div class="section-heading">
+                <p>LOCAL STORIES • REGIONAL DEVELOPMENTS</p>
+                <h2>Northeastern Kenya & Lagdera News</h2>
+                <span>Community-focused information and reporting from Lagdera, Garissa County and the wider Northeastern region.</span>
+            </div>
+
+            <div class="news-grid">
+                <article class="news-card">
+                    <p class="editorial-label">Lagdera Constituency</p>
+                    <h3>Lagdera Updates</h3>
+                    <p>Community developments, public notices, education, healthcare, infrastructure and local events affecting Lagdera residents.</p>
+                </article>
+
+                <article class="news-card">
+                    <p class="editorial-label">Garissa County</p>
+                    <h3>Garissa County News</h3>
+                    <p>County affairs, public services, development updates, community initiatives and matters of public interest.</p>
+                </article>
+
+                <article class="news-card">
+                    <p class="editorial-label">Northeastern Kenya</p>
+                    <h3>Regional Developments</h3>
+                    <p>Relevant updates from across Northeastern Kenya, including education, health, livelihoods, peacebuilding and public services.</p>
+                </article>
+            </div>
+
+            <div class="notice-panel">
+                <strong>Our reporting standard:</strong> Information will be checked before publication where possible.
+                Reports based on claims, eyewitness accounts or developing situations will be clearly attributed and labelled.
+                Corrections will be made when credible new information becomes available.
+            </div>
+
+            <div class="section-actions">
+                <a href="community-information.html" class="button button-primary">Visit Community Information</a>
+                <a href="#contact" class="button button-secondary">Submit a News Tip</a>
+            </div>
+        </section>
+
+        <!-- COMMUNITY INFORMATION -->
+        <section id="community">
+            <div class="section-heading">
+                <p>INFORMATION THAT MATTERS</p>
+                <h2>Community Information Hub</h2>
+                <span>Useful public notices, verified announcements, opportunities and awareness information.</span>
+            </div>
+
+            <div class="platform-grid">
+                <article class="platform-card">
+                    <div class="platform-icon">📢</div>
+                    <h3>Public Notices</h3>
+                    <p>Important announcements and service information relevant to the community.</p>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-icon">🎓</div>
+                    <h3>Education & Opportunities</h3>
+                    <p>Information about learning opportunities, training, applications and community programmes.</p>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-icon">🤝</div>
+                    <h3>Community Awareness</h3>
+                    <p>Useful awareness information about health, safety, peacebuilding and public services.</p>
+                </article>
+            </div>
+
+            <div class="section-actions">
+                <a href="community-information.html" class="button button-primary">Open Community Information</a>
+            </div>
+        </section>
+
+        <!-- BUSINESS DIRECTORY AND ADVERTISING -->
+        <section id="business-directory">
+            <div class="section-heading">
+                <p>SUPPORTING BUSINESS VISIBILITY</p>
+                <h2>Business Directory & Promotions</h2>
+                <span>Discover businesses featured through Bishar Digital Studio and explore opportunities to promote your own business.</span>
+            </div>
+
+            <div class="business-grid">
+                <article class="business-profile-card">
+                    <p class="business-label">Featured Business Profile</p>
+                    <h3>AK FITNESS CO</h3>
+                    <p>
+                        Discover fitness equipment and accessories from AK Fitness Co.
+                        The business serves customers in Dagahley and offers delivery options across Kenya.
+                    </p>
+                    <div class="business-actions">
+                        <a href="ak-fitness-co.html" class="button button-primary">View Business & Catalogue</a>
+                        <a href="https://wa.me/c/254745655067" target="_blank" rel="noopener noreferrer" class="button button-secondary">Explore WhatsApp Catalogue</a>
+                    </div>
+                </article>
+
+                <article class="business-profile-card">
+                    <p class="business-label">Promote Your Business</p>
+                    <h3>Put Your Business in the Spotlight</h3>
+                    <p>
+                        We welcome enquiries from businesses interested in a profile page,
+                        product catalogue, promotional poster or sponsored feature.
+                    </p>
+                    <div class="business-actions">
+                        <a href="#advertise" class="button button-primary">Advertise With Us</a>
+                        <a href="https://wa.me/254768445136" target="_blank" rel="noopener noreferrer" class="button button-secondary">Send an Enquiry</a>
+                    </div>
+                </article>
+            </div>
+
+            <p class="section-note">
+                Business profiles and paid promotional content will be identified clearly.
+                Business details and claims should be checked before publication.
+            </p>
+        </section>
+
+        <!-- ADVERTISE WITH US -->
+        <section id="advertise">
+            <div class="section-heading">
+                <p>REACH OUR AUDIENCE</p>
+                <h2>Advertise With Bishar Digital Studio</h2>
+                <span>Promotional opportunities for businesses, organisations and service providers.</span>
+            </div>
+
+            <div class="platform-grid">
+                <article class="platform-card">
+                    <div class="platform-icon">🏢</div>
+                    <h3>Business Profile</h3>
+                    <p>A dedicated profile introducing your business, services and contact information.</p>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-icon">🛍️</div>
+                    <h3>Product Catalogue</h3>
+                    <p>A structured page to present products or services with photographs and enquiry links.</p>
+                </article>
+
+                <article class="platform-card">
+                    <div class="platform-icon">📣</div>
+                    <h3>Sponsored Promotion</h3>
+                    <p>Promotional graphics and sponsored features clearly labelled for website visitors.</p>
+                </article>
+            </div>
+
+            <div class="notice-panel">
+                <strong>Interested in advertising?</strong> Contact us to discuss your business, the audience you want to reach
+                and the type of promotion you need. Prices and deliverables will be agreed before publication.
+            </div>
+
+            <div class="section-actions">
+                <a href="mailto:mohamudbi065@gmail.com?subject=Advertising%20Enquiry%20-%20Bishar%20Digital%20Studio" class="button button-primary">Email Advertising Enquiry</a>
+                <a href="https://wa.me/254768445136?text=Hello%20Bishar%20Digital%20Studio%2C%20I%20would%20like%20to%20ask%20about%20advertising." target="_blank" rel="noopener noreferrer" class="button button-secondary">WhatsApp Us</a>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
         <section id="about">
-    <div class="about-image">
-        <img
-            src="images/profile-photo2.png"
-            alt="Bishar, founder of Bishar Digital Studio"
-            class="about-photo">
-    </div>
+            <div class="about-image">
+                <img
+                    src="images/profile-photo2.png"
+                    alt="Founder of Bishar Digital Studio"
+                    class="about-photo">
+            </div>
 
-    <div class="about-content">
-        <p class="section-label">ABOUT BISHAR DIGITAL STUDIO</p>
-        <h2>Creative support for your digital goals.</h2>
+            <div class="about-content">
+                <p class="section-label">ABOUT BISHAR DIGITAL STUDIO</p>
+                <h2>Creativity, knowledge and information for a connected community.</h2>
 
-        <p>
-            BISHAR DIGITAL STUDIO provides practical and affordable digital
-            services for individuals, students, and businesses. From visuals
-            design to professional documents, we help bring your ideas to life.
-        </p>
+                <p>
+                    Bishar Digital Studio is a creative and digital platform offering focused design services,
+                    digital education, business promotion and community-focused information.
+                </p>
 
-        <p>
-            Our goal is simple: deliver quality work, communicate clearly, and
-            make digital services accessible to everyone.
-        </p>
+                <p>
+                    Our work brings together creative communication, cybersecurity awareness,
+                    technology learning and responsible regional information.
+                </p>
 
-        <h3>Why choose us?</h3>
+                <h3>Our commitments</h3>
+                <ul class="why-choose-us">
+                    <li>Professional and clear communication</li>
+                    <li>Useful and accessible digital learning</li>
+                    <li>Responsible handling of community information</li>
+                    <li>Transparent business promotions</li>
+                    <li>Respectful discussion of public issues</li>
+                </ul>
+            </div>
+        </section>
 
-        <ul class="why-choose-us">
-            <li>Professional and friendly service</li>
-            <li>Fast turnaround times</li>
-            <li>Affordable digital solutions</li>
-            <li>Attention to detail in every project</li>
-        </ul>
-    </div>
-</section>
-
+        <!-- CONTACT -->
         <section id="contact">
-    <div class="section-heading">
-        <p>GET IN TOUCH</p>
-        <h2>Let’s work together</h2>
-        <span>Contact BISHAR DIGITAL STUDIO for fast and affordable digital services.</span>
-    </div>
-
-    <div class="contact-grid">
-        <a class="contact-card" href="mailto:mohamudbi065@gmail.com">
-            <span class="contact-icon">✉️</span>
-            <div>
-                <h3>Email Us</h3>
-                <p>mohamudbi065@gmail.com</p>
+            <div class="section-heading">
+                <p>GET IN TOUCH</p>
+                <h2>Contact Bishar Digital Studio</h2>
+                <span>For design services, business promotions, news tips, corrections and general enquiries.</span>
             </div>
-        </a>
 
-        <a class="contact-card" href="tel:+254768445136">
-            <span class="contact-icon">📞</span>
-            <div>
-                <h3>Call Us</h3>
-                <p>+254 768 445 136</p>
+            <div class="contact-grid">
+                <a class="contact-card" href="mailto:mohamudbi065@gmail.com">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p>mohamudbi065@gmail.com</p>
+                    </div>
+                </a>
+
+                <a class="contact-card" href="tel:+254768445136">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>+254 768 445 136</p>
+                    </div>
+                </a>
+
+                <a
+                    class="contact-card"
+                    href="https://wa.me/254768445136"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    <span class="contact-icon">💬</span>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>+254 768 445 136</p>
+                    </div>
+                </a>
             </div>
-        </a>
-
-        <a
-    class="contact-card"
-    href="https://wa.me/254768445136"
-    target="_blank"
-    rel="noopener">
-    <span class="contact-icon">💬</span>
-    <div>
-        <h3>WhatsApp</h3>
-        <p>+254 768 445 136</p>
-    </div>
-</a>
-    </div>
-</section>
+        </section>
 
     </main>
 
+    <!-- FOOTER AND VISITOR FEEDBACK -->
     <footer>
-    <p class="footer-name">BISHAR DIGITAL STUDIO</p>
-        
+        <p class="footer-name">BISHAR DIGITAL STUDIO</p>
 
-<section class="service-card feedback-card">
-  <div class="feedback-content">
-    <span class="feedback-label">HELP US IMPROVE</span>
+        <section class="service-card feedback-card">
+            <div class="feedback-content">
+                <span class="feedback-label">HELP US IMPROVE</span>
+                <h2>Your Feedback Matters!</h2>
+                <p>
+                    Have you visited Bishar Digital Studio?
+                    We would love to hear your experience.
+                    Your feedback helps us improve our creative services,
+                    digital lessons and community information.
+                </p>
+                <a
+                    href="https://docs.google.com/forms/d/e/1FAIpQLSdB_jK0ZL83bVrMeAwiPvJwPYdMHT-M2n0SBzh0_Fiq_l283A/viewform?usp=header"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-primary">
+                    Share Your Feedback →
+                </a>
+                <small>Thank you for helping us grow.</small>
+            </div>
+        </section>
 
-    <h2>Your Feedback Matters!</h2>
+        <div class="footer-links">
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#cybersecurity">Digital Learning</a>
+            <a href="#politics">Politics & Governance</a>
+            <a href="#regional-news">Regional News</a>
+            <a href="#business-directory">Business Directory</a>
+            <a href="community-information.html">Community Information</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
 
-    <p>
-      Have you visited Bishar Digital Studio?
-      We would love to hear your experience.
-      Your feedback helps us improve our cybersecurity
-      lessons, digital services and community information.
-    </p>
-
-    <a
-      href="https://docs.google.com/forms/d/e/1FAIpQLSdB_jK0ZL83bVrMeAwiPvJwPYdMHT-M2n0SBzh0_Fiq_l283A/viewform?usp=header"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="button button-primary">
-      Share Your Feedback →
-    </a>
-
-    <small>Thank you for helping us grow.</small>
-  </div>
-</section>
-
-<style>
-.feedback-card {
-  background: #101d35;
-  border: 1px solid #20b66b;
-  border-left: 5px solid #20b66b;
-  border-radius: 14px;
-  padding: 35px 22px;
-  margin: 35px auto;
-  text-align: center;
-  max-width: 850px;
-  color: #ffffff;
-}
-
-.feedback-content h2 {
-  color: #ffffff;
-  margin: 12px 0;
-  font-size: 27px;
-}
-
-.feedback-label {
-  color: #20d681;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 2px;
-}
-
-.feedback-content p {
-  color: #e0e7ef;
-  line-height: 1.7;
-  max-width: 620px;
-  margin: 12px auto 22px;
-}
-
-.feedback-card .button {
-  display: inline-block;
-  background: #20b66b;
-  color: #ffffff;
-  padding: 13px 25px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.feedback-card .button:hover {
-  background: #159653;
-}
-
-.feedback-content small {
-  display: block;
-  color: #b8c5d5;
-  margin-top: 18px;
-}
-</style>
-
-
-
-    <div class="footer-links">
-        <a href="#">Home</a>
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-    <p>&copy; 2026 BISHAR DIGITAL STUDIO. All Rights Reserved.</p>
-</footer>
+        <p>&copy; 2026 BISHAR DIGITAL STUDIO. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
